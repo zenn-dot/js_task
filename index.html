@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+
+    <h1 >Skills Tracker</h1>
+    <p>zhansayatazhibayeva@gmail.com</p>
+    <button class="log"><span>Log out</span></button> 
+
+    </div>
+
+    <div>
+        <div class="skills">
+        <div class="ds">
+        <p class="r">Dashboard</p>
+        <h1 class="r">Skill Learning Tracker</h1>
+        <p class="r">Tarck your skills, practice sessions, and consistency</p>
+        </div>
+        <button class="add"><span>Add Skill</span></button>
+        </div>
+
+       <div class="cards">
+        <div class="card">
+            <p>Total Skills</p>
+            <h1>6</h1>
+        </div>
+
+        <div class="card">
+            <p>Practice Sessions</p>
+            <h1>24</h1>
+        </div>
+
+        <div class="card">
+            <p>Current Streak</p>
+            <h1>7 days</h1>
+        </div>
+
+        <div class="card">
+            <p>Hours Practiced</p>
+            <h1>18h</h1>
+        </div>
+       </div>
+        
+       <div class="y">
+        <h1>Your Skills</h1>
+      <p>View All</p>
+       </div>
+      
+      
+      <div class="react">
+        <div class="card_skills">
+        <h1>English</h1>
+        <p>Intermediate</p>
+      </div>
+
+      <div class="card_skills">
+        <h1>React</h1>
+        <p>Beginner</p>
+      </div>
+
+      <div class="card_skills">
+        <h1>UI Design</h1>
+        <p>Beginner</p>
+      </div>
+      </div>
+      
+      
+     
+    <div class="recent">
+        <h1>Recent Sessions</h1>
+        <div class="card3">
+        <h3>Speaking practice</h3>
+        <p>English</p>
+    </div>
+
+    <div class="card3">
+        <h3>Build Dashboard layout</h3>
+        <p>React</p>
+    </div>
+
+    <div class="card3">
+        <h3>Studied hierarchy</h3>
+        <p>UI design</p>
+    </div>
+    </div>
+     
+
+    </div>
+    
+    <script>
+    let body = document.querySelector('body');
+    let header = document.querySelector('.header');
+    let skills = document.querySelector('.skills');
+    let cards = document.querySelector('.cards');
+    let card = document.querySelectorAll('.card');
+    let react = document.querySelector('.react');
+    let card_skills = document.querySelectorAll('.card_skills');
+    let add = document.querySelector('.add');
+    let log = document.querySelector('.log');
+    let card3 = document.querySelectorAll('.card3');
+    let recent = document.querySelector('.recent')
+    let r = document.querySelectorAll('.r');
+    let y = document.querySelector('.y')
+   
+    
+
+     
+    body.style.backgroundColor = "white"
+    body.style.fontFamily = "Times New Roman"
+
+
+   
+    header.style.display = "flex"
+    header.style.justifyContent = "space-between"
+    header.style.alignItems = "center"
+    header.style.backgroundColor = "white"
+    header.style.padding = "5px"
+    header.style.width = "100%";
+    header.style.height = "80px"
+    header.style.borderBottom = "1px solid gray"
+    
+    log.style.backgroundColor = "white"
+    log.style.border = "1px solid gray"
+    log.style.padding = "5px 10px"
+
+
+    
+    r.forEach(c => {
+    
+    c.style.display = "flex"
+    c.style.flexDirection = "column"
+});
+   
+
+
+    add.style.backgroundColor = "white"
+    add.style.width = "90px"
+    add.style.border = "1px solid gray";
+    add.style.borderRadius = "3px"
+    add.style.height = "40px";
+    add.style.marginTop = "10px"
+     
+    card.forEach(c => {
+    c.style.background = "white";
+    c.style.width = "250px";
+    c.style.height = "90px"
+    c.style.border = "1px solid gray";
+    c.style.padding = "8px";
+    c.style.borderRadius = "9px"
+});
+    
+    cards.style.display = "flex"
+    cards.style.justifyContent = "center"
+    cards.style.gap = "110px"
+    cards.style.alignItems = "center";
+    cards.style.padding = "8px"
+    
+    skills.style.display = "flex"
+    skills.style.justifyContent = "space-between"
+    skills.style.padding = "5px"
+    skills.style.marginTop = "15px"
+
+     
+  
+
+
+    card_skills.forEach(c => {
+    c.style.background = "white";
+    c.style.width = "450px";
+    c.style.height = "90px"
+    
+    c.style.border = "1px solid gray";
+    c.style.padding = "8px";
+    c.style.borderRadius = "9px"
+});
+    
+    y.style.display = "flex"
+    y.style.justifyContent = "space-between"
+    y.style.alignItems = "center"
+    y.style.marginTop = "25px"
+
+
+    card3.forEach(c => {
+    c.style.background = "white";
+    c.style.width = "100%";
+    c.style.height = "105px"
+    c.style.border = "1px solid gray"
+    c.style.padding = "5px"
+    c.style.borderRadius = "10px"
+});
+     
+    
+     
+    react.style.display = "flex";
+    react.style.justifyContent = "center";
+    react.style.gap = "80px";
+    
+    recent.style.display = "flex";
+    recent.style.flexDirection = "column"
+    recent.style.gap = "13px"
+    recent.style.padding = "8px"
+    recent.style.marginTop ="15px"
+
+    </script>
+
+
+
+
+</body>
+</html>
